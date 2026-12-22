@@ -1,0 +1,5 @@
+﻿"Title","AssetTag","AssetType","Status","SerialNumber","MakeAndModel","Location","PurchaseDate","AssignmentDate","WarrantyDate","AssignedTo"
+"First","AST-LAP-001","Laptops","Assigned","SN-DL5440-8821","Dell Latitude 5440","HQ - Floor 2, Desk 14","12/10/2026","12/18/2026","12/24/2026","Grady Archie"
+"Second","AST-MON-001","Monitors","Available","SN-U2723QE-4419","Dell UltraSharp 27 U2723QE","HQ - IT Storage Room B","12/10/2026","12/15/2026","12/30/2026",
+"Third","AST-MOB-001","Mobiles","Assigned","SN-IP15-9034","Apple iPhone 15 (128GB)","Sales Office - Floor 1","12/3/2026","12/14/2026","12/30/2026","Grady Archie"
+"Fourth","AST-MOB-985","Monitor","Assigned","SN-U2723QE-4418","Dell Latitude 5440","HQ - IT Storage Room B","12/9/2026","12/15/2026","12/22/2026","MOD Administrator"
